@@ -32,6 +32,7 @@
 ## 🚀 Currently working on
 
 - 🦀 Learning **Rust**, focused on systems programming and performance
+- 🐳 Learning **Docker** too
 - 📈 Studying **trading and data analysis** with AI assistance
 - 🧪 Projects that combine engineering and software (simulations, control, numerical analysis)
 
